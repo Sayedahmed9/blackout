@@ -1,5 +1,5 @@
 // The maker's credit, shown on the public pages.
-export const AUTHOR = { name: 'Jawwad Nagarmat', url: 'https://github.com/7awwad' };
+export const AUTHOR = { name: 'Sayed Ahmed', url: 'https://github.com/7awwad' };
 
 export default function BuiltBy({ className = '' }: { className?: string }) {
   return (

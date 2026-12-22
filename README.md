@@ -1,6 +1,6 @@
 # BLACKOUT Event
 
-Built by [Jawwad Nagarmat](https://github.com/7awwad).
+Built by [Sayed Ahmed](https://github.com/7awwad).
 
 A live team game for college events. Teams join on their phones with a PIN, battle through mini games the organiser picks, and climb a leaderboard. Then the organiser cuts the power. Games stop on every screen, the top teams get abilities, and everyone races to find five QR cards hidden around the venue (two more are bluffs that lock a team’s scanner for 30 seconds), rebuild their coordinator’s phone number two digits at a time and make the first call. Each printed card has its own QR style and card shape.
 
